@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Social Media Growth Agency</title>
+
+<style>
+:root {
+  --primary: #ffd400;
+  --blue: #1e90ff;
+  --dark: #1c1c1c;
+  --gray: #666;
+  --bg: #f7f9fc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: var(--dark);
+}
+
+/* ================= NAVBAR ================= */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: linear-gradient(135deg, #f7f9fc, #eef3ff);
+  padding: 90px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  line-height: 1.3;
+}
+
+.hero p {
+  margin: 20px 0;
+  color: var(--gray);
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--primary);
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: #000;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* HERO IMAGE */
+.hero img {
+  width: 100%;
+  border-radius: 20px;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+/* ================= SECTION ================= */
+.section {
+  padding: 80px 10%;
+}
+
+.section h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.section p {
+  color: var(--gray);
+  max-width: 700px;
+}
+
+/* ================= IMAGE GRID ================= */
+.image-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.image-grid img {
+  width: 100%;
+  border-radius: 16px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.image-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* ================= FEATURES ================= */
+/* ====== FEATURES UPGRADE ====== */
+.features-wrap {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.feature-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.feature-box {
+  background: #fff;
+  padding: 22px;
+  border-radius: 16px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.feature-box:hover {
+  transform: translateY(-6px);
+}
+
+.feature-icon {
+  font-size: 26px;
+  background: var(--primary);
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-box h4 {
+  margin-bottom: 6px;
+}
+
+.feature-graphic img {
+  width: 100%;
+  animation: float 4s ease-in-out infinite;
+}
+
+@media(max-width:900px) {
+  .features-wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ================= FORM ================= */
+/* ===== AUDIT FORM – CLEAN UI ===== */
+.audit-wrapper {
+  max-width: 1000px;
+  margin: 60px auto 0;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.audit-image {
+  background: linear-gradient(135deg, #eef3ff, #f7f9fc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.audit-image img {
+  width: 100%;
+  max-width: 320px;
+}
+
+.audit-form {
+  padding: 45px;
+}
+
+.audit-form h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.audit-form p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+.audit-form input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #e2e6ea;
+  background: #f7f9fc;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.audit-form button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media(max-width:900px) {
+  .audit-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+/* ================= PRICING ================= */
+/* ===== PRICING – VERTICAL CARDS ===== */
+.pricing-vertical {
+  width: 100%;
+  justify-content: center;
+  margin: 60px auto 0;
+  display: flex;
+  /* flex-direction: column; */
+  gap: 25px;
+}
+
+.price-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 35px 30px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+  text-align: center;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.price-card:hover {
+  transform: translateY(-6px);
+}
+
+.price-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #777;
+}
+
+.price-card ul {
+  list-style: none;
+  margin: 25px 0;
+}
+
+.price-card li {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.highlight {
+  border: 2px solid var(--primary);
+}
+
+.highlight-badge {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary);
+  color: #000;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ===== FEATURES MOBILE RESPONSIVENESS ===== */
+@media (max-width: 768px) {
+
+  .features-wrap {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-box {
+    align-items: center;
+    gap: 14px;
+    padding: 18px;
+  }
+
+  .feature-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 22px;
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+
+  .feature-box h4 {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .feature-box p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .feature-graphic {
+    text-align: center;
+  }
+
+  .feature-graphic img {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
+
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  nav ul {
+    display: none;
+  }
+  .pricing-vertical{
+    flex-direction: column !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-container">
+    <div class="logo">GrowSocial</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#work">Our Work</a></li>
+      <li><a href="#audit">Free Audit</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>We Help Businesses Grow on Instagram</h1>
+    <p>Strategy-driven content, organic growth & real engagement that converts.</p>
+    <a href="#audit" class="btn">Get Free Strategy Call</a>
+  </div>
+  <!-- UPLOAD YOUR IMAGE HERE -->
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh7mXRkQitUjL-HuFjrMdGC-FnA-Dl-uXiWA&s" alt="Social Media Growth">
+</section>
+
+<!-- IMAGE SECTION -->
+<section class="section" id="work">
+  <h2>Our Work & Results</h2>
+  <p>Replace these images with your client work, analytics screenshots or designs.</p>
+
+  <div class="image-grid">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdAeErCx1KuWSw_Zmrvp8HJtYpy_cPsFTv8Q&s" alt="">
+    <img src="https://www.shutterstock.com/image-vector/idea-business-strategy-social-media-600nw-2394478171.jpg" alt="">
+    <img src="https://www.archxstudio.com/wp-content/uploads/2022/01/motion-graphics-in-digital-marketing.png" alt="">
+  </div>
+</section>
+
+<!-- FEATURES -->
+<!-- <section class="section">
+  <h2>Is This Happening to Your Business?</h2>
+
+  <div class="features">
+    <div class="feature">✔ Right audience targeting</div>
+    <div class="feature">✔ Consistent content planning</div>
+    <div class="feature">✔ Engagement & trust building</div>
+    <div class="feature">✔ Performance analytics</div>
+  </div>
+</section> -->
+<section class="section">
+  <h2>Is This Happening to Your Business?</h2>
+  <p>We don’t guess. We use strategy, consistency, and optimization to build accounts that convert.</p>
+
+  <div class="features-wrap">
+
+    <div class="feature-list">
+      <div class="feature-box">
+        <div class="feature-icon">🎯</div>
+        <div>
+          <h4>Right Audience Targeting</h4>
+          <p>Reach people who are ready to engage & buy.</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">📅</div>
+        <div>
+          <h4>Consistent Content</h4>
+          <p>Clear posting schedule with strategic planning.</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">💬</div>
+        <div>
+          <h4>Real Engagement</h4>
+          <p>Build trust, visibility & brand authority.</p>
+        </div>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-icon">📊</div>
+        <div>
+          <h4>Performance Analytics</h4>
+          <p>Track what works & scale faster.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- UPLOAD GRAPHIC IMAGE -->
+    <div class="feature-graphic">
+      <img src="https://media.istockphoto.com/id/2022180534/vector/business-digital-marketing-team-working-meeting-analytics-for-strategies-planning-concept.jpg?s=612x612&w=0&k=20&c=BIykee_mapDeqzIF9wu15buBCNoZnaxAXnC9qckys3Q=" alt="Social Media Analytics">
+    </div>
+
+  </div>
+</section>
+
+<!-- AUDIT FORM -->
+<!-- <section class="section" id="audit">
+  <h2>Get a FREE Social Media Audit</h2>
+
+  <div class="audit">
+    <div>
+      <p>✔ Profile & content review</p>
+      <p>✔ Growth suggestions</p>
+      <p>✔ Best plan recommendation</p>
+    </div>
+
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Name" required>
+      <input type="text" placeholder="WhatsApp / Phone" required>
+      <input type="text" placeholder="Business Type" required>
+      <button type="submit">Claim Free Audit</button>
+    </form>
+  </div>
+</section> -->
+<section class="section" id="audit">
+  <h2 style="text-align:center;">Get a FREE Social Media Audit</h2>
+  <p style="text-align:center;">Find out exactly what’s holding your growth back</p>
+
+  <div class="audit-wrapper">
+
+    <div class="audit-image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfF0HyAuQWyBMtSFaEseQt2_jy6Lq_gIIz_A&s" alt="Free Audit">
+    </div>
+
+    <div class="audit-form">
+      <h3>Claim Your Free Audit 🚀</h3>
+      <p>No spam. We personally review your account.</p>
+
+      <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="text" placeholder="WhatsApp / Phone" required>
+        <input type="text" placeholder="Business Type" required>
+
+        <button class="btn" type="submit">Get Free Audit</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- PRICING -->
+<!-- <section class="section" id="pricing">
+  <h2>Choose the Right Plan</h2>
+
+  <div class="pricing">
+    <div class="card">
+      <h3>Basic</h3>
+      <div class="price">₹7,999</div>
+      <p>Small Businesses</p>
+    </div>
+
+    <div class="card popular">
+      <h3>Premium</h3>
+      <div class="price">₹9,999</div>
+      <p>Growing Brands</p>
+    </div>
+
+    <div class="card">
+      <h3>Ultra</h3>
+      <div class="price">₹14,999</div>
+      <p>Aggressive Growth</p>
+    </div>
+  </div>
+</section> -->
+<section class="section" id="pricing">
+  <h2 style="text-align:center;">Choose the Right Plan</h2>
+  <p style="text-align:center;">Simple pricing. No fake promises.</p>
+
+  <div class="pricing-vertical">
+
+    <div class="price-card">
+      <h3>Basic Service</h3>
+      <div class="price">₹7,999 <span>/ month</span></div>
+      <ul>
+        <li>✔ 10 Static Posts</li>
+        <li>✔ 8 Stories</li>
+        <li>✔ Basic Graphics</li>
+      </ul>
+      <a href="#audit" class="btn">Get Started</a>
+    </div>
+
+    <div class="price-card highlight">
+      <div class="highlight-badge">MOST POPULAR</div>
+      <h3>Premium Service</h3>
+      <div class="price">₹9,999 <span>/ month</span></div>
+      <ul>
+        <li>✔ 20+ Posts</li>
+        <li>✔ Reels & Carousels</li>
+        <li>✔ Weekly Strategy</li>
+      </ul>
+      <a href="#audit" class="btn">Choose Plan</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Ultra Premium</h3>
+      <div class="price">₹14,999 <span>/ month</span></div>
+      <ul>
+        <li>✔ Advanced Growth</li>
+        <li>✔ Influencer Guidance</li>
+        <li>✔ Priority Support</li>
+      </ul>
+      <a href="#audit" class="btn">Book Call</a>
+    </div>
+
+  </div>
+</section>
+
+
+<script>
+const features = document.querySelectorAll(".feature");
+
+window.addEventListener("scroll", () => {
+  features.forEach(f => {
+    if (f.getBoundingClientRect().top < window.innerHeight - 50) {
+      f.classList.add("show");
+    }
+  });
+});
+
+function submitForm(e) {
+  e.preventDefault();
+  alert("✅ Thank you! We will contact you within 24 hours.");
+}
+</script>
+
+</body>
+</html>
